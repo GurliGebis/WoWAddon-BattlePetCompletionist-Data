@@ -1,4 +1,4 @@
-## Interface: 50503
+## Interface: 50504
 ## Title: Battle Pet Completionist: Pet Data
 ## Version: @project-version@
 ## Notes: Pet data for Battle Pet Completionist

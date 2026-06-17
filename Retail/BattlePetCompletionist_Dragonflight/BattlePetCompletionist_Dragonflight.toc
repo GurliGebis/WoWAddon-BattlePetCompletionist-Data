@@ -1,4 +1,4 @@
-## Interface: 120005
+## Interface: 120007
 ## Title: Battle Pet Completionist: Dragonflight Data
 ## Version: @project-version@
 ## Notes: Dragonflight expansion pet data for Battle Pet Completionist

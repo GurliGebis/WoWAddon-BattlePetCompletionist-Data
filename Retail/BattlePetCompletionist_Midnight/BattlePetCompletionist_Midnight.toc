@@ -1,4 +1,4 @@
-## Interface: 120005
+## Interface: 120007
 ## Title: Battle Pet Completionist: Midnight Data
 ## Version: @project-version@
 ## Notes: Midnight expansion pet data for Battle Pet Completionist

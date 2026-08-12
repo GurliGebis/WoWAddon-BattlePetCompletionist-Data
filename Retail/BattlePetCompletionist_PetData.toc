@@ -1,4 +1,4 @@
-## Interface: 120007
+## Interface: 120100
 ## Title: Battle Pet Completionist: Pet Data
 ## Version: @project-version@
 ## Notes: Pet data for Battle Pet Completionist

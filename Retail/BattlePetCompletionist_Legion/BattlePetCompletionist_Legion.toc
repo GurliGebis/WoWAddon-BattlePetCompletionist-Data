@@ -1,4 +1,4 @@
-## Interface: 120007
+## Interface: 120100
 ## Title: Battle Pet Completionist: Legion Data
 ## Version: @project-version@
 ## Notes: Legion expansion pet data for Battle Pet Completionist

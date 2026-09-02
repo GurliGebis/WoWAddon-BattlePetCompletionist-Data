@@ -3,6 +3,7 @@
       "map": 15,
       "pets": [
          {
+            "npcId": 7543,
             "id": 56,
             "coordinates": [
                "73.8 47.6"
@@ -14,6 +15,7 @@
       "map": 25,
       "pets": [
          {
+            "npcId": 7383,
             "id": 42,
             "coordinates": [
                "32.6 78.0",
@@ -26,6 +28,7 @@
       "map": 27,
       "pets": [
          {
+            "npcId": 7560,
             "id": 72,
             "coordinates": [
                "70.6 49.0"
@@ -37,24 +40,28 @@
       "map": 37,
       "pets": [
          {
+            "npcId": 7385,
             "id": 40,
             "coordinates": [
                "44.2 53.2"
             ]
          },
          {
+            "npcId": 7384,
             "id": 41,
             "coordinates": [
                "44.2 53.2"
             ]
          },
          {
+            "npcId": 7382,
             "id": 43,
             "coordinates": [
                "44.2 53.2"
             ]
          },
          {
+            "npcId": 7381,
             "id": 45,
             "coordinates": [
                "44.2 53.2"
@@ -66,6 +73,7 @@
       "map": 51,
       "pets": [
          {
+            "npcId": 15429,
             "id": 114,
             "coordinates": [
                "33.2 39.6"
@@ -77,6 +85,7 @@
       "map": 56,
       "pets": [
          {
+            "npcId": 7395,
             "id": 55,
             "coordinates": [
                "5.4 55.8",
@@ -106,12 +115,14 @@
             ]
          },
          {
+            "npcId": 7543,
             "id": 56,
             "coordinates": [
                "64.6 50.6"
             ]
          },
          {
+            "npcId": 7544,
             "id": 58,
             "coordinates": [
                "33.2 51.6",
@@ -125,6 +136,7 @@
       "map": 64,
       "pets": [
          {
+            "npcId": 7394,
             "id": 52,
             "coordinates": [
                "85.6 91.6"
@@ -136,18 +148,21 @@
       "map": 69,
       "pets": [
          {
+            "npcId": 7545,
             "id": 59,
             "coordinates": [
                "54.4 9.0"
             ]
          },
          {
+            "npcId": 7545,
             "id": 59,
             "coordinates": [
                "48.8 11.2"
             ]
          },
          {
+            "npcId": 9662,
             "id": 87,
             "coordinates": [
                "72.6 45.2"
@@ -159,6 +174,7 @@
       "map": 70,
       "pets": [
          {
+            "npcId": 7543,
             "id": 56,
             "coordinates": [
                "47.6 69.8"
@@ -170,6 +186,7 @@
       "map": 78,
       "pets": [
          {
+            "npcId": 15429,
             "id": 114,
             "coordinates": [
                "33.2 34.6"
@@ -181,6 +198,7 @@
       "map": 81,
       "pets": [
          {
+            "npcId": 15429,
             "id": 114,
             "coordinates": [
                "45.8 48.6",
@@ -193,12 +211,14 @@
       "map": 83,
       "pets": [
          {
+            "npcId": 7547,
             "id": 57,
             "coordinates": [
                "68.6 50.2"
             ]
          },
          {
+            "npcId": 7554,
             "id": 69,
             "coordinates": [
                "22.4 46.6",
@@ -302,6 +322,7 @@
             ]
          },
          {
+            "npcId": 15699,
             "id": 116,
             "coordinates": [
                "59.2 49.8"
@@ -313,6 +334,7 @@
       "map": 84,
       "pets": [
          {
+            "npcId": 7386,
             "id": 46,
             "coordinates": [
                "48.0 58.4",
@@ -329,6 +351,7 @@
             ]
          },
          {
+            "npcId": 7555,
             "id": 67,
             "coordinates": [
                "55.8 3.6",
@@ -336,36 +359,42 @@
             ]
          },
          {
+            "npcId": 7553,
             "id": 68,
             "coordinates": [
                "56.0 3.4"
             ]
          },
          {
+            "npcId": 16085,
             "id": 122,
             "coordinates": [
                "62.6 75.6"
             ]
          },
          {
+            "npcId": 16547,
             "id": 125,
             "coordinates": [
                "56.0 55.0"
             ]
          },
          {
+            "npcId": 16548,
             "id": 126,
             "coordinates": [
                "56.0 55.0"
             ]
          },
          {
+            "npcId": 16549,
             "id": 127,
             "coordinates": [
                "56.0 55.0"
             ]
          },
          {
+            "npcId": 16701,
             "id": 128,
             "coordinates": [
                "49.2 71.8"
@@ -377,6 +406,7 @@
       "map": 85,
       "pets": [
          {
+            "npcId": 7395,
             "id": 55,
             "coordinates": [
                "54.4 89.4",
@@ -388,6 +418,7 @@
             ]
          },
          {
+            "npcId": 7565,
             "id": 75,
             "coordinates": [
                "32.0 66.0",
@@ -402,6 +433,7 @@
             ]
          },
          {
+            "npcId": 7562,
             "id": 77,
             "coordinates": [
                "32.2 63.6",
@@ -417,6 +449,7 @@
             ]
          },
          {
+            "npcId": 7567,
             "id": 78,
             "coordinates": [
                "31.8 65.2",
@@ -435,36 +468,42 @@
             ]
          },
          {
+            "npcId": 15186,
             "id": 107,
             "coordinates": [
                "67.8 40.4"
             ]
          },
          {
+            "npcId": 15710,
             "id": 117,
             "coordinates": [
                "52.6 77.8"
             ]
          },
          {
+            "npcId": 15706,
             "id": 118,
             "coordinates": [
                "52.6 77.8"
             ]
          },
          {
+            "npcId": 15698,
             "id": 119,
             "coordinates": [
                "52.6 77.8"
             ]
          },
          {
+            "npcId": 15705,
             "id": 120,
             "coordinates": [
                "52.6 77.8"
             ]
          },
          {
+            "npcId": 16069,
             "id": 121,
             "coordinates": [
                "66.2 43.0",
@@ -474,30 +513,35 @@
             ]
          },
          {
+            "npcId": 16085,
             "id": 122,
             "coordinates": [
                "52.8 77.6"
             ]
          },
          {
+            "npcId": 16547,
             "id": 125,
             "coordinates": [
                "58.0 57.6"
             ]
          },
          {
+            "npcId": 16548,
             "id": 126,
             "coordinates": [
                "58.0 57.6"
             ]
          },
          {
+            "npcId": 16549,
             "id": 127,
             "coordinates": [
                "58.0 57.6"
             ]
          },
          {
+            "npcId": 16701,
             "id": 128,
             "coordinates": [
                "47.6 38.6"
@@ -509,36 +553,42 @@
       "map": 87,
       "pets": [
          {
+            "npcId": 15186,
             "id": 107,
             "coordinates": [
                "50.8 11.2"
             ]
          },
          {
+            "npcId": 15710,
             "id": 117,
             "coordinates": [
                "33.6 66.6"
             ]
          },
          {
+            "npcId": 15706,
             "id": 118,
             "coordinates": [
                "33.6 66.6"
             ]
          },
          {
+            "npcId": 15698,
             "id": 119,
             "coordinates": [
                "33.6 66.6"
             ]
          },
          {
+            "npcId": 15705,
             "id": 120,
             "coordinates": [
                "33.6 66.6"
             ]
          },
          {
+            "npcId": 16069,
             "id": 121,
             "coordinates": [
                "48.4 14.0",
@@ -552,6 +602,7 @@
             ]
          },
          {
+            "npcId": 16085,
             "id": 122,
             "coordinates": [
                "33.6 66.6"
@@ -563,18 +614,21 @@
       "map": 88,
       "pets": [
          {
+            "npcId": 14421,
             "id": 70,
             "coordinates": [
                "62.8 58.4"
             ]
          },
          {
+            "npcId": 16085,
             "id": 122,
             "coordinates": [
                "43.6 54.0"
             ]
          },
          {
+            "npcId": 16701,
             "id": 128,
             "coordinates": [
                "19.8 25.2"
@@ -586,6 +640,7 @@
       "map": 89,
       "pets": [
          {
+            "npcId": 7555,
             "id": 67,
             "coordinates": [
                "63.8 54.6",
@@ -594,6 +649,7 @@
             ]
          },
          {
+            "npcId": 7553,
             "id": 68,
             "coordinates": [
                "63.4 53.8",
@@ -603,12 +659,14 @@
             ]
          },
          {
+            "npcId": 16085,
             "id": 122,
             "coordinates": [
                "45.2 57.6"
             ]
          },
          {
+            "npcId": 16701,
             "id": 128,
             "coordinates": [
                "62.0 48.2"
@@ -620,6 +678,7 @@
       "map": 90,
       "pets": [
          {
+            "npcId": 7395,
             "id": 55,
             "coordinates": [
                "67.2 43.2",
@@ -635,12 +694,14 @@
             ]
          },
          {
+            "npcId": 16085,
             "id": 122,
             "coordinates": [
                "66.0 37.4"
             ]
          },
          {
+            "npcId": 16701,
             "id": 128,
             "coordinates": [
                "67.8 11.2"
@@ -652,12 +713,14 @@
       "map": 103,
       "pets": [
          {
+            "npcId": 16085,
             "id": 122,
             "coordinates": [
                "74.2 55.4"
             ]
          },
          {
+            "npcId": 16701,
             "id": 128,
             "coordinates": [
                "42.6 25.6"
@@ -669,6 +732,7 @@
       "map": 109,
       "pets": [
          {
+            "npcId": 7380,
             "id": 44,
             "coordinates": [
                "43.4 29.2"
@@ -680,12 +744,14 @@
       "map": 110,
       "pets": [
          {
+            "npcId": 16085,
             "id": 122,
             "coordinates": [
                "64.2 67.0"
             ]
          },
          {
+            "npcId": 16701,
             "id": 128,
             "coordinates": [
                "70.4 44.0"
@@ -697,6 +763,7 @@
       "map": 124,
       "pets": [
          {
+            "npcId": 15429,
             "id": 114,
             "coordinates": [
                "35.4 37.2"
@@ -708,6 +775,7 @@
       "map": 210,
       "pets": [
          {
+            "npcId": 7390,
             "id": 47,
             "coordinates": [
                "42.6 69.0",
@@ -715,12 +783,14 @@
             ]
          },
          {
+            "npcId": 7391,
             "id": 49,
             "coordinates": [
                "48.8 77.0"
             ]
          },
          {
+            "npcId": 7389,
             "id": 51,
             "coordinates": [
                "42.6 69.0",
@@ -728,6 +798,7 @@
             ]
          },
          {
+            "npcId": 8376,
             "id": 83,
             "coordinates": [
                "43.0 72.0"
@@ -739,6 +810,7 @@
       "map": 247,
       "pets": [
          {
+            "npcId": 15429,
             "id": 114,
             "coordinates": [
                "69.0 65.0"
@@ -750,6 +822,7 @@
       "map": 291,
       "pets": [
          {
+            "npcId": 7387,
             "id": 50,
             "coordinates": [
                "55.6 43.8"
@@ -761,18 +834,21 @@
       "map": 407,
       "pets": [
          {
+            "npcId": 7550,
             "id": 64,
             "coordinates": [
                "54.0 62.4"
             ]
          },
          {
+            "npcId": 7549,
             "id": 65,
             "coordinates": [
                "54.0 62.4"
             ]
          },
          {
+            "npcId": 14878,
             "id": 106,
             "coordinates": [
                "55.8 70.6"
@@ -784,6 +860,7 @@
       "map": 627,
       "pets": [
          {
+            "npcId": 7561,
             "id": 74,
             "coordinates": [
                "58.6 39.6"

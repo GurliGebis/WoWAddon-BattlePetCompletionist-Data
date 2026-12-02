@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Battle Pet Completionist: Vanilla Data
 ## Version: @project-version@
 ## Notes: Vanilla expansion pet data for Battle Pet Completionist
